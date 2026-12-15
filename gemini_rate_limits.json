@@ -11,8 +11,8 @@
             "fine_category": "細項用途標籤: text, vision, speech, image_gen, live_api, grounding, embedding"
         }
     },
-    "last_updated_date": "2026/12/14",
-    "last_updated_at": "2026-12-14 08:06:16",
+    "last_updated_date": "2026/12/15",
+    "last_updated_at": "2026-12-15 08:13:11",
     "models": [
         {
             "api_name": "gemini-3.8-live-extended-thinking",
@@ -37,9 +37,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -66,11 +66,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -97,9 +97,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -126,9 +126,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -155,11 +155,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -186,11 +186,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -217,9 +217,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -247,12 +247,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -280,12 +280,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -312,9 +312,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -341,9 +341,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -370,11 +370,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -426,11 +426,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -457,14 +457,14 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
-                "code_completion",
-                "translation",
-                "realtime_audio_video",
-                "reasoning",
-                "text_generation",
-                "websocket_live",
                 "vision_screenshot_ocr",
-                "low_latency_dialog"
+                "low_latency_dialog",
+                "code_completion",
+                "reasoning",
+                "websocket_live",
+                "text_generation",
+                "translation",
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -491,9 +491,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -520,11 +520,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -552,12 +552,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -585,12 +585,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -618,9 +618,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -648,9 +648,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -677,9 +677,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -707,12 +707,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -794,9 +794,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -823,9 +823,9 @@
             "fine_category": "embedding",
             "fine_category_name_zh": "🔍 向量檢索 (Embedding)",
             "capabilities": [
+                "rag_retrieval",
                 "semantic_search",
-                "text_embedding",
-                "rag_retrieval"
+                "text_embedding"
             ],
             "usage_description_zh": "文字向量化與語意檢索模型，專用於企業 RAG 知識庫與文件搜尋，不直接進行文字對話生成。"
         },
@@ -852,9 +852,9 @@
             "fine_category": "live_api",
             "fine_category_name_zh": "⚡ 即時對話 (Live API)",
             "capabilities": [
+                "low_latency_dialog",
                 "websocket_live",
-                "realtime_audio_video",
-                "low_latency_dialog"
+                "realtime_audio_video"
             ],
             "usage_description_zh": "專屬 WebSocket 協議低延遲即時對話 API，不相容標準 REST HTTP generateContent 呼叫。"
         },
@@ -906,9 +906,9 @@
             "fine_category": "embedding",
             "fine_category_name_zh": "🔍 向量檢索 (Embedding)",
             "capabilities": [
+                "rag_retrieval",
                 "semantic_search",
-                "text_embedding",
-                "rag_retrieval"
+                "text_embedding"
             ],
             "usage_description_zh": "文字向量化與語意檢索模型，專用於企業 RAG 知識庫與文件搜尋，不直接進行文字對話生成。"
         },
@@ -1010,15 +1010,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1045,11 +1045,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -1076,15 +1076,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1111,15 +1111,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1146,15 +1146,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1182,12 +1182,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -1215,11 +1215,11 @@
             "fine_category_name_zh": "🎨 圖像與影音生成",
             "capabilities": [
                 "code_completion",
-                "translation",
+                "image_generation",
                 "reasoning",
                 "text_generation",
-                "video_generation",
-                "image_generation"
+                "translation",
+                "video_generation"
             ],
             "usage_description_zh": "文字生成高畫質圖片與短影片 (Imagen / Veo)。⚠️ 需在 GCP 專案繫結信用卡結算帳戶。"
         },
@@ -1347,9 +1347,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1377,9 +1377,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1407,9 +1407,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1437,9 +1437,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1466,15 +1466,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1501,15 +1501,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1536,11 +1536,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -1568,12 +1568,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -1600,15 +1600,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1636,9 +1636,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1666,11 +1666,11 @@
             "fine_category_name_zh": "🎨 圖像與影音生成",
             "capabilities": [
                 "code_completion",
-                "translation",
+                "image_generation",
                 "reasoning",
                 "text_generation",
-                "video_generation",
-                "image_generation"
+                "translation",
+                "video_generation"
             ],
             "usage_description_zh": "文字生成高畫質圖片與短影片 (Imagen / Veo)。⚠️ 需在 GCP 專案繫結信用卡結算帳戶。"
         },
@@ -1698,9 +1698,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1728,12 +1728,12 @@
             "fine_category_name_zh": "🎙️ 語音合成與 TTS",
             "capabilities": [
                 "voice_synthesis",
-                "tts",
                 "code_completion",
-                "translation",
                 "reasoning",
+                "tts",
+                "text_to_speech",
                 "text_generation",
-                "text_to_speech"
+                "translation"
             ],
             "usage_description_zh": "專利語音合成模型 (TTS)，文字轉高擬真對話語音，不支援圖像或螢幕截圖輸入。"
         },
@@ -1760,15 +1760,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -1795,8 +1795,8 @@
             "fine_category": "image_gen",
             "fine_category_name_zh": "🎨 圖像與影音生成",
             "capabilities": [
-                "video_generation",
-                "image_generation"
+                "image_generation",
+                "video_generation"
             ],
             "usage_description_zh": "文字生成高畫質圖片與短影片 (Imagen / Veo)。⚠️ 需在 GCP 專案繫結信用卡結算帳戶。"
         },
@@ -1853,11 +1853,11 @@
             "fine_category_name_zh": "🎨 圖像與影音生成",
             "capabilities": [
                 "code_completion",
-                "translation",
+                "image_generation",
                 "reasoning",
                 "text_generation",
-                "video_generation",
-                "image_generation"
+                "translation",
+                "video_generation"
             ],
             "usage_description_zh": "文字生成高畫質圖片與短影片 (Imagen / Veo)。⚠️ 需在 GCP 專案繫結信用卡結算帳戶。"
         },
@@ -1885,11 +1885,11 @@
             "fine_category_name_zh": "🎨 圖像與影音生成",
             "capabilities": [
                 "code_completion",
-                "translation",
+                "image_generation",
                 "reasoning",
                 "text_generation",
-                "video_generation",
-                "image_generation"
+                "translation",
+                "video_generation"
             ],
             "usage_description_zh": "文字生成高畫質圖片與短影片 (Imagen / Veo)。⚠️ 需在 GCP 專案繫結信用卡結算帳戶。"
         },
@@ -1916,11 +1916,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -1947,11 +1947,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -1978,15 +1978,15 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
+                "vision_screenshot_ocr",
+                "google_maps",
+                "chat_dialog",
                 "google_search",
                 "code_completion",
-                "translation",
-                "realtime_fact_checking",
-                "chat_dialog",
-                "google_maps",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -2041,9 +2041,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -2070,11 +2070,11 @@
             "fine_category": "grounding",
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
-                "google_search",
-                "realtime_fact_checking",
-                "chat_dialog",
+                "vision_screenshot_ocr",
                 "google_maps",
-                "vision_screenshot_ocr"
+                "chat_dialog",
+                "google_search",
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         },
@@ -2101,8 +2101,8 @@
             "fine_category": "image_gen",
             "fine_category_name_zh": "🎨 圖像與影音生成",
             "capabilities": [
-                "video_generation",
-                "image_generation"
+                "image_generation",
+                "video_generation"
             ],
             "usage_description_zh": "文字生成高畫質圖片與短影片 (Imagen / Veo)。⚠️ 需在 GCP 專案繫結信用卡結算帳戶。"
         },
@@ -2129,11 +2129,11 @@
             "fine_category": "vision",
             "fine_category_name_zh": "👁️ 視覺與截圖辨識",
             "capabilities": [
+                "vision_screenshot_ocr",
                 "code_completion",
-                "translation",
                 "reasoning",
                 "text_generation",
-                "vision_screenshot_ocr"
+                "translation"
             ],
             "usage_description_zh": "原生多模態模型，支援圖片、PDF 報告與螢幕截圖辨識，具備高精度 OCR 與文字創作能力。"
         },
@@ -2161,9 +2161,9 @@
             "fine_category_name_zh": "🌐 實時網路搜尋與地圖引註",
             "capabilities": [
                 "google_search",
-                "realtime_fact_checking",
+                "google_maps",
                 "chat_dialog",
-                "google_maps"
+                "realtime_fact_checking"
             ],
             "usage_description_zh": "完全支援一般日常對話與文字創作，並在此基礎上自動連結 Google 實時 Web 搜尋與 Maps 提供最新出處解答。"
         }
